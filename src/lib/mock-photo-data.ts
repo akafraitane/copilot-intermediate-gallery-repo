@@ -109,5 +109,60 @@ export const mockPhotos: Photo[] = [
     views: 4321,
     photographer: 'Tom Anderson',
     dateTaken: '2023-12-20'
+  },
+  {
+    id: '10',
+    url: '/placeholder-10.jpg',
+    title: 'Autumn Forest Path',
+    tags: ['landscape', 'autumn', 'forest', 'nature'],
+    likes: 178,
+    downloads: 67,
+    views: 1843,
+    photographer: 'Rachel Green',
+    dateTaken: '2026-02-14'
+  },
+  {
+    id: '11',
+    url: '/placeholder-11.jpg',
+    title: 'Coastal Cliffs at Dawn',
+    tags: ['seascape', 'cliffs', 'dawn', 'ocean', 'dramatic'],
+    likes: 295,
+    downloads: 118,
+    views: 3156,
+    photographer: 'Omar Khalil',
+    dateTaken: '2026-03-22'
+  },
+  {
+    id: '12',
+    url: '/placeholder-12.jpg',
+    title: 'City Rooftop Sunrise',
+    tags: ['city', 'sunrise', 'urban', 'rooftop'],
+    likes: 142,
+    downloads: 48,
+    views: 1360,
+    photographer: 'Maya Patel',
+    dateTaken: '2026-04-01'
+  },
+  {
+    id: '13',
+    url: '/placeholder-13.jpg',
+    title: 'Historic Bridge Silhouette',
+    tags: ['architecture', 'bridge', 'silhouette', 'evening'],
+    likes: 213,
+    downloads: 82,
+    views: 2024,
+    photographer: 'Chen Li',
+    dateTaken: '2025-11-20'
+  },
+  {
+    id: '14',
+    url: '/placeholder-14.jpg',
+    title: 'Golden Meadow',
+    tags: ['landscape', 'meadow', 'golden-hour', 'nature'],
+    likes: 167,
+    downloads: 59,
+    views: 1487,
+    photographer: 'Carlos Rivera',
+    dateTaken: '2026-01-10'
   }
 ];
